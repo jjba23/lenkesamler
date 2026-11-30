@@ -13,6 +13,12 @@ This project adheres loosely to [[https://semver.org/spec/v2.0.0.html][Semantic 
 
 *[Released]*
 
+** v0.2.3 (2026-11-30)
+
+*** Changed
+
+- The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
+
 ** v0.2.2 (2026-11-30)
 
 *** Changed
@@ -79,9 +85,3 @@ the rest of the collection at the same commit.
 
 A maintenance release: the sources are identical to *v0.0.1*, the first tagged
 release, and this tag gives downstream packagers a release to follow.
-** 0.2.3 (2026-11-30)
-
-*** Changed
-
-- The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
-
