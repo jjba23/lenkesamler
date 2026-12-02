@@ -20,7 +20,7 @@
 %global debug_package %{nil}
 
 Name:           lenkesamler
-Version:        0.2.4
+Version:        0.2.5
 Release:        0
 Summary:        Bookmark manager, sync tool and archiver in Guile Scheme
 License:        MIT
@@ -110,6 +110,8 @@ VERITAS_TEST_TYPE=unit VERITAS_RUN_BENCHMARKS=false guile -L ./src -L ./test -c 
 %{_datadir}/lenkesamler/scripts/log.bash
 
 %changelog
+* Wed Dec 02 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.2.5
+- Every asset ~dokgen~ writes is copied beside the chapter, so a published API reference no longer 404s on ~dokgen-index.json~ and ~dokgen-mermaid.js~.
 * Wed Dec 02 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.2.4
 - Builds against Guix master at ecbebf72 and the channel that carries jointhefreeworld 2.0.9; nothing else changed.
 * Mon Nov 30 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.2.3
