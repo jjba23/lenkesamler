@@ -23,7 +23,7 @@
 
 stdenv.mkDerivation {
   pname = "lenkesamler";
-  version = "0.2.6";
+  version = "0.2.7";
 
   src = ./.;
 
